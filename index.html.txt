@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; text-align: center; padding: 50px; }
+        h1 { color: #333; }
+    </style>
+</head>
+<body>
+    <h1>M. Mohsin Shahid</h1>
+    <p>In this lab, I learned how to manage branches, resolve merge conflicts, and deploy a live site using GitHub Pages.</p>
+</body>
+</html>
